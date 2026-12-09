@@ -1,0 +1,7 @@
+metric,current,balanced
+cycle time (s),53.0,41.0
+balance efficiency,0.7641509433962265,0.9878048780487805
+good units per shift,480.6,573.5
+good units per hour,60.075,71.6875
+avg station idle %,25.158680555555556,11.075217013888889
+avg station oee,0.7081996527777779,0.8423020833333333
